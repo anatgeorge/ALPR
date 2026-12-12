@@ -1,7 +1,49 @@
 
-body {
-    background-color: rgb(255, 255, 255);
+.container{
+    display: grid; 
+    grid-template-rows: 5em 1fr; /* navbar height, then remaining space */
+    grid-template-areas: 
+    "navbar"
+    "main"; /* This defines the visual positions */
+    background-color: aqua;
 }
+
+.content{
+    grid-area: main;
+    margin: 1em;
+    min-height: 100vh;
+}
+
+.navbar{
+    grid-area: navbar;
+    background-color:hotpink;
+}
+
+.navbar ul{
+    list-style-type: none; /*remove bullet points*/
+    justify-self: center;
+    display: flex; /* puts list items next to each other*/
+}
+
+.navbar ul li a {
+    display: block; /*vertically centered in navbar*/
+    padding: 1em; /*space between list items*/
+    text-decoration: none;  /*no underline*/
+    font-size: large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+  }
+
+/*.iframe-wrapper{
+    /display: flex;
+    justify-content: center;
+}*/
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
 h1 {
     color:rgb(0, 0, 0);font-family:'Times New Roman';
 }
