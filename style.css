@@ -9,7 +9,7 @@
 
 .content {
     grid-area: main;
-    margin: 1rem;
+    margin: 2rem;
     min-height: 100vh;
 }
 
@@ -57,7 +57,6 @@
     border: .25rem solid black;
     border-radius: 5px;
     padding: 1rem;
-    margin: 1rem;
 }
 
 .question {
