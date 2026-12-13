@@ -51,10 +51,30 @@
     transform-origin: 0 0;
 }
 
+.quiz {
+    background-color: white;
+    width: 50vw;
+    border: .25rem solid black;
+    border-radius: 5px;
+    padding: 1rem;
+    margin: 1rem;
+}
+
+.question {
+    font-weight: normal;
+    
+}
+
+.options {
+    display: grid;
+    gap: 1rem;
+}
+
 html,
 body {
     margin: 0;
     padding: 0;
+    line-height: 1.5;
 }
 
 body {
