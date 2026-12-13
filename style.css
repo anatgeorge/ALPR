@@ -15,6 +15,9 @@
 
 .navbar {
     grid-area: navbar;
+    position: fixed;
+    z-index: 1;
+    width: 100%;
     background-color: hotpink;
 }
 
@@ -31,10 +34,22 @@
     font-weight: bold;
 }
 
-/*.iframe-wrapper{
-    /display: flex;
-    justify-content: center;
-}*/
+.iframe-wrapper{
+    container-type: inline-size;
+    display: block;
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+    width: 50vw; /*size of the iframe*/
+}
+
+.iframe-wrapper iframe{
+    position: absolute;
+    height: 800px;
+    width: 1280px;
+    transform: scale(calc(50vw / 1280px)); /*shrink content to fit wrapper*/
+    transform-origin: 0 0;
+}
 
 html,
 body {
