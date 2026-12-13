@@ -51,7 +51,7 @@
     transform-origin: 0 0;
 }
 
-.quiz {
+.quiz { /*container for quiz*/
     background-color: white;
     width: 50vw;
     border: .25rem solid black;
@@ -61,13 +61,13 @@
 }
 
 .question {
-    font-weight: normal;
+    font-weight: normal; /*idk what to put here*/
     
 }
 
 .options {
-    display: grid;
-    gap: 1rem;
+    display: grid;/*each option starts on a new line*/
+    gap: 1rem;/*space between options*/
 }
 
 html,
