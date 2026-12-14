@@ -3,6 +3,7 @@
     grid-template-rows: 5rem 1fr; /*navbar height, then remaining space*/
     grid-template-areas: /*This defines the visual positions*/
         "navbar"
+        "sidepanel"
         "main";
     background-color: aqua;
 }
@@ -11,6 +12,53 @@
     grid-area: main;
     margin: 2rem;
     min-height: 100vh;
+}
+
+.sidepanel {
+  height: 31.25rem; 
+  width: 0; /* 0 width - change this with JavaScript */
+  position: sticky; 
+  z-index: 1; 
+  top: 0;
+  left: 0;
+  background-color: hotpink; 
+  overflow-x: hidden; /* Disable horizontal scroll */
+  padding-top: 3.75rem;
+  transition: 0.5s; /* 0.5 second transition effect to slide in the sidepanel */
+}
+
+.sidepanel a {
+  padding: .5rem .5rem .5rem 2rem;
+  text-decoration: none;
+  font-size: 1.75rem;
+  color: white;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidepanel ul{
+    list-style-type: none; /*remove bullet points*/
+}
+
+.sidepanel ul li a{
+    font-size: 1.25rem;
+}
+
+.sidepanel .closebtn {
+  position: absolute;
+  top: 0;
+  right: 1.5rem;
+  font-size: 2.25rem;
+  margin-left: 3rem;
+}
+
+.openbtn {
+  font-size: 1.25rem;
+  cursor: pointer;
+  background-color: hotpink;
+  color: white;
+  padding: .625rem .938rem;
+  border: none;
 }
 
 .navbar {
