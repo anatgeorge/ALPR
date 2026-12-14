@@ -5,7 +5,7 @@
         "navbar"
         "sidepanel"
         "main";
-    background-color: aqua;
+    background-color: whitesmoke;
 }
 
 .content {
@@ -21,7 +21,7 @@
   z-index: 1; 
   top: 0;
   left: 0;
-  background-color: hotpink; 
+  background-color: darkslategray; 
   overflow-x: hidden; /* Disable horizontal scroll */
   padding-top: 3.75rem;
   transition: 0.5s; /* 0.5 second transition effect to slide in the sidepanel */
@@ -55,7 +55,7 @@
 .openbtn {
   font-size: 1.25rem;
   cursor: pointer;
-  background-color: hotpink;
+  background-color: darkslategray;
   color: white;
   padding: .625rem .938rem;
   border: none;
@@ -66,7 +66,7 @@
     position: fixed;
     z-index: 1;
     width: 100%;
-    background-color: hotpink;
+    background-color:darkslategray;
 }
 
 .navbar ul {
@@ -80,6 +80,8 @@
     padding: 1rem; /*space between list items*/
     text-decoration: none; /*no underline*/
     font-weight: bold;
+    color: white;
+    font-size: 2em;
 }
 
 .iframe-wrapper{
@@ -100,10 +102,9 @@
 }
 
 .quiz { /*container for quiz*/
-    background-color: white;
     width: 50vw;
-    border: .25rem solid black;
-    border-radius: 5px;
+    border: .25rem solid tomato;
+    border-radius: 10px;
     padding: 1rem;
 }
 
@@ -116,6 +117,12 @@
     display: grid;/*each option starts on a new line*/
     gap: 1rem;/*space between options*/
 }
+
+@media (hover: hover) { /*check device type*/
+    input[type="radio"]:not(:disabled):hover { /*apply to active radio buttons*/
+      outline: 3px solid tomato; /*add an outline*/
+    }
+  }
 
 html,
 body {
