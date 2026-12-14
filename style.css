@@ -3,6 +3,7 @@
     grid-template-rows: 5rem 1fr; /*navbar height, then remaining space*/
     grid-template-areas: /*This defines the visual positions*/
         "navbar"
+        "sidepanel"
         "main";
     background-color: aqua;
 }
@@ -14,41 +15,49 @@
 }
 
 .sidepanel {
-  height: 250px; /* Specify a height */
+  height: 31.25rem; 
   width: 0; /* 0 width - change this with JavaScript */
-  position: fixed; /* Stay in place */
-  z-index: 1; /* Stay on top */
+  position: sticky; 
+  z-index: 1; 
   top: 0;
   left: 0;
-  background-color: #111; /* Black*/
+  background-color: hotpink; 
   overflow-x: hidden; /* Disable horizontal scroll */
-  padding-top: 60px; /* Place content 60px from the top */
+  padding-top: 3.75rem;
   transition: 0.5s; /* 0.5 second transition effect to slide in the sidepanel */
 }
 
 .sidepanel a {
-  padding: 8px 8px 8px 32px;
+  padding: .5rem .5rem .5rem 2rem;
   text-decoration: none;
-  font-size: 25px;
-  color: #818181;
+  font-size: 1.75rem;
+  color: white;
   display: block;
   transition: 0.3s;
+}
+
+.sidepanel ul{
+    list-style-type: none; /*remove bullet points*/
+}
+
+.sidepanel ul li a{
+    font-size: 1.25rem;
 }
 
 .sidepanel .closebtn {
   position: absolute;
   top: 0;
-  right: 25px;
-  font-size: 36px;
-  margin-left: 50px;
+  right: 1.5rem;
+  font-size: 2.25rem;
+  margin-left: 3rem;
 }
 
 .openbtn {
-  font-size: 20px;
+  font-size: 1.25rem;
   cursor: pointer;
-  background-color: #111;
+  background-color: hotpink;
   color: white;
-  padding: 10px 15px;
+  padding: .625rem .938rem;
   border: none;
 }
 
