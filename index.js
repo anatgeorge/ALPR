@@ -1,3 +1,13 @@
+function openNav() {
+  document.getElementById("tableOfContents").style.width = "250px";
+  document.getElementById("main").style.marginLeft = "250px";
+}
+
+function closeNav() {
+  document.getElementById("tableOfContents").style.width = "0";
+  document.getElementById("main").style.marginLeft = "0";
+}
+
 const quiz = document.getElementById("quiz");
 const quizData = [
     {
