@@ -36,6 +36,14 @@
   transition: 0.3s;
 }
 
+.sidepanel a:hover{
+    text-decoration:underline;
+}
+
+.sidepanel a:focus{
+    text-decoration:underline;
+}
+
 .sidepanel ul{
     list-style-type: none; /*remove bullet points*/
 }
@@ -52,6 +60,14 @@
   margin-left: 3rem;
 }
 
+.sidepanel .closebtn:hover{
+    text-decoration:underline;
+}
+
+.sidepanel .closebtn:focus{
+    text-decoration:underline;
+}
+
 .openbtn {
   font-size: 1.25rem;
   cursor: pointer;
@@ -59,6 +75,14 @@
   color: white;
   padding: .625rem .938rem;
   border: none;
+}
+
+.openbtn:hover{
+    text-decoration:underline;
+}
+
+.openbtn:focus{
+    text-decoration:underline;
 }
 
 .navbar {
@@ -82,6 +106,16 @@
     font-weight: bold;
     color: white;
     font-size: 2em;
+}
+
+.navbar ul li a:hover{
+    color: black;
+    text-decoration:underline;
+}
+
+.navbar ul li a:focus{
+    color: black;
+    text-decoration:underline;
 }
 
 .iframe-wrapper{
