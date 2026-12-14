@@ -40,7 +40,7 @@
     position: relative;
     overflow: hidden;
     aspect-ratio: 16 / 10;
-    width: 50vw; /*size of the iframe*/
+    width: 50vw; /*size of the iframe as percent of screen width*/
 }
 
 .iframe-wrapper iframe{
