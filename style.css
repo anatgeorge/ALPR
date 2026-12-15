@@ -109,12 +109,10 @@
 }
 
 .navbar ul li a:hover{
-    color: black;
     text-decoration:underline;
 }
 
 .navbar ul li a:focus{
-    color: black;
     text-decoration:underline;
 }
 
