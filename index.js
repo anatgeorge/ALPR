@@ -1,11 +1,9 @@
 function openNav() {
-    document.getElementById("tableOfContents").style.width = "15rem";
-    document.getElementById("content").style.marginLeft = "15rem";//not actually doing anything rn..
+    document.getElementById("tableOfContents").style.width = "17rem";//check if this covers table of contents button on mobile as well
 }
 
 function closeNav() {
   document.getElementById("tableOfContents").style.width = "0";
-  document.getElementById("content").style.marginLeft ="0";//not actually doing anything rn..
 }
 
 const quiz = document.getElementById("quiz");

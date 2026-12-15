@@ -15,7 +15,7 @@
 }
 
 .sidepanel {
-  height: 31.25rem; 
+  height: 0; 
   width: 0; /* 0 width - change this with JavaScript */
   position: sticky; 
   z-index: 1; 
@@ -27,8 +27,12 @@
   transition: 0.5s; /* 0.5 second transition effect to slide in the sidepanel */
 }
 
+@media screen and (max-height: 5000px) {
+  .sidepanel {min-height:100vh;} /*needs mobile testing! it works on my computer for sure*/
+}
+
 .sidepanel a {
-  padding: .5rem .5rem .5rem 2rem;
+  padding: .5rem .75rem .5rem 2rem;
   text-decoration: none;
   font-size: 1.75rem;
   color: white;
@@ -69,11 +73,11 @@
 }
 
 .openbtn {
-  font-size: 1.25rem;
+  font-size: 1.75rem;
   cursor: pointer;
   background-color: darkslategray;
   color: white;
-  padding: .625rem .938rem;
+  padding: 0rem 1rem;
   border: none;
 }
 
