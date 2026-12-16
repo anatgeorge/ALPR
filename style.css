@@ -14,77 +14,6 @@
     min-height: 100vh;
 }
 
-.sidepanel {
-  height: 31.25rem; 
-  width: 0; /* 0 width - change this with JavaScript */
-  position: sticky; 
-  z-index: 1; 
-  top: 0;
-  left: 0;
-  background-color: darkslategray; 
-  overflow-x: hidden; /* Disable horizontal scroll */
-  padding-top: 3.75rem;
-  transition: 0.5s; /* 0.5 second transition effect to slide in the sidepanel */
-}
-
-.sidepanel a {
-  padding: .5rem .5rem .5rem 2rem;
-  text-decoration: none;
-  font-size: 1.75rem;
-  color: white;
-  display: block;
-  transition: 0.3s;
-}
-
-.sidepanel a:hover{
-    text-decoration:underline;
-}
-
-.sidepanel a:focus{
-    text-decoration:underline;
-}
-
-.sidepanel ul{
-    list-style-type: none; /*remove bullet points*/
-}
-
-.sidepanel ul li a{
-    font-size: 1.25rem;
-}
-
-.sidepanel .closebtn {
-  position: absolute;
-  top: 0;
-  right: 1.5rem;
-  font-size: 2.25rem;
-  margin-left: 3rem;
-}
-
-.sidepanel .closebtn:hover{
-    text-decoration:underline;
-}
-
-.sidepanel .closebtn:focus{
-    text-decoration:underline;
-}
-
-.openbtn {
-  font-size: 1.25rem;
-  cursor: pointer;
-  background-color: darkslategray;
-  color: white;
-  padding: .625rem .938rem;
-  border: none;
-}
-
-.openbtn:hover{
-    text-decoration:underline;
-}
-
-.openbtn:focus{
-    text-decoration:underline;
-}
-
 .navbar {
     grid-area: navbar;
     position: fixed;
@@ -108,12 +37,51 @@
     font-size: 2em;
 }
 
-.navbar ul li a:hover{
-    text-decoration:underline;
+.sidepanel {
+  height: 31.25rem; 
+  width: 0; /* 0 width - change this with JavaScript */
+  position: sticky; 
+  z-index: 1; 
+  top: 0;
+  left: 0;
+  background-color: darkslategray; 
+  overflow-x: hidden; /* Disable horizontal scroll */
+  padding-top: 3.75rem;
+  transition: 0.5s; /* 0.5 second transition effect to slide in the sidepanel */
 }
 
-.navbar ul li a:focus{
-    text-decoration:underline;
+.sidepanel a {
+  padding: .5rem .5rem .5rem 2rem;
+  text-decoration: none;
+  font-size: 1.75rem;
+  color: white;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidepanel ul{
+    list-style-type: none; /*remove bullet points*/
+}
+
+.sidepanel ul li a{
+    font-size: 1.25rem;
+}
+
+.sidepanel .closebtn {
+  position: absolute;
+  top: 0;
+  right: 1.5rem;
+  font-size: 2.25rem;
+  margin-left: 3rem;
+}
+
+.openbtn {
+  font-size: 1.25rem;
+  cursor: pointer;
+  background-color: darkslategray;
+  color: white;
+  padding: .625rem .938rem;
+  border: none;
 }
 
 .iframe-wrapper{
@@ -150,27 +118,54 @@
     gap: 1rem;/*space between options*/
 }
 
+/*focus*/
+.navbar ul li a:focus{
+    text-decoration:underline;
+}
+
+.openbtn:focus{
+    text-decoration:underline;
+}
+
+.sidepanel a:focus{
+    text-decoration:underline;
+}
+
+.sidepanel .closebtn:focus{
+    text-decoration:underline;
+}
+
+/*hover*/
+
+.navbar ul li a:hover{
+    text-decoration:underline;
+}
+
+.openbtn:hover{
+    text-decoration:underline;
+}
+
+.sidepanel a:hover{
+    text-decoration:underline;
+}
+
+.sidepanel .closebtn:hover{
+    text-decoration:underline;
+}
+
 @media (hover: hover) { /*check device type*/
     input[type="radio"]:not(:disabled):hover { /*apply to active radio buttons*/
       outline: 3px solid tomato; /*add an outline*/
     }
-  }
+}
 
+/*text*/
 html,
 body {
     margin: 0;
     padding: 0;
     line-height: 1.5;
 }
-
-.source {
-    scroll-margin-top: 10rem;
-}
-
-p:target {
-    background-color: gold;
-    display: inline-block;
-  }
 
 body {
     font-size: 16px;
@@ -192,6 +187,15 @@ h3 {
 p {
     font-size: 1rem;
 }
+
+.source {
+    scroll-margin-top: 10rem;
+}
+
+p:target {
+    background-color: gold;
+    display: inline-block;
+  }
 
 a:has(sup) {
     text-decoration: none;
