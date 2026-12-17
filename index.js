@@ -11,14 +11,29 @@ function closeNav() {
 const quiz = document.getElementById("quiz");
 const quizData = [
     {
-        question: "Question 1",
-        options: ["option 1", "option 2", "option 3", "option 4"],
-        answer: "option 1"
+        question: "How many states in the US do NOT have ALPR regulations?",
+        options: ["38", "29", "12", "11"],
+        answer: "29"
     },
     {
-        question: "Question 2",
-        options: ["option 1", "option 2", "option 3", "option 4"],
-        answer: "option 3"
+        question: "How many states in the US have warrants required for some part of ALPR data access?",
+        options: ["7", "29", "12", "20"],
+        answer: "7"
+    },
+    {
+        question: "How many cases of stalking by police officers using the flock surveillance system have been recorded by the Institute for Justice?",
+        options: ["65", "287", "49", "105"],
+        answer: "105"
+    },
+    {
+        question: "How much money do cities spend on maintenance of surveillance cameras each year?",
+        options: ["$3,000 per camera", "$500 per camera", "$300 per camera", "$1,300 per camera"],
+        answer: "$3,000 per camera"
+    },    
+    {
+        question: " How many flock camera database searches by law enforcement have been recorded with 'immigration' as a logged reason?",
+        options: ["4,000", "3,000", "2,000", "1,000"],
+        answer: "4,000"
     },
     // Add more questions here
 ];
