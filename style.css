@@ -140,7 +140,7 @@
     text-decoration:underline;
 }
 
-a:focus {
+.content a:focus {
     color: rgb(230, 67, 39);
 }
 
