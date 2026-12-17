@@ -1,11 +1,9 @@
 function openNav() {
     document.getElementById("tableOfContents").style.width = "15rem";
-    document.getElementById("content").style.marginLeft = "15rem";//not actually doing anything rn..
 }
 
 function closeNav() {
   document.getElementById("tableOfContents").style.width = "0";
-  document.getElementById("content").style.marginLeft ="0";//not actually doing anything rn..
 }
 
 const quiz = document.getElementById("quiz");
@@ -35,7 +33,6 @@ const quizData = [
         options: ["4,000", "3,000", "2,000", "1,000"],
         answer: "4,000"
     },
-    // Add more questions here
 ];
 
 const questionElement = document.getElementById("question");
@@ -43,6 +40,9 @@ const optionsElement = document.getElementById("options");
 const submitButton = document.getElementById("submit");
 const nextButton = document.getElementById("next")
 const restartButton = document.getElementById("restart")
+
+var answerExplain = [", check if your state does at https://www.findingflock.com/learn/alpr-laws-by-state/", ", Connecticut, Minnesota, Montana, North Carolina, Utah, Vermont, and Washington", ", primarily women were being stalked", ", not including installation costs for new cameras", ", and some police departments have these searches logged even if they have a department policy to not use ALPRs in immigration enforcement. "];
+//answerExplain.innerHTML=answerExplain.innerHTML.replace("", "<a href='https://www.findingflock.com/learn/alpr-laws-by-state/'>$1</a>");
 
 let currentQuestion = 0;
 let score = 0;
@@ -89,7 +89,7 @@ function submitAnswer() {
         if (input.value === correctAnswer) { //style correct answer
             label.style.color = "green";
             label.style.fontWeight = "bold";
-            label.appendChild(document.createTextNode(" (Correct)"));
+            label.appendChild(document.createTextNode(" (Correct)"+answerExplain[currentQuestion]));
 
         } else if (input.checked) { //style incorrect answer
             label.style.color = "red";
