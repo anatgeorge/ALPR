@@ -50,10 +50,11 @@
   margin-top: 7rem; /*align with open button*/
   padding-top: 3.75rem;
   transition: 0.5s; /* 0.5 second transition effect to slide in the sidepanel */
+  height: 100vh;
 }
 
 .sidepanel a {
-  padding: .5rem .5rem .5rem 2rem;
+  padding: .5rem;
   text-decoration: none;
   font-size: 1.75rem;
   color: white;
@@ -62,7 +63,7 @@
 }
 
 .sidepanel ul{
-    list-style-type: none; /*remove bullet points*/
+    color: white;
 }
 
 .sidepanel ul li a{
@@ -193,6 +194,10 @@ h3 {
 
 p {
     font-size: 1rem;
+}
+
+.heading{
+    scroll-margin-top: 10rem;
 }
 
 .source {
