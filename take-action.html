@@ -4,6 +4,7 @@
 <head>
     <title>ALPR Take Action Page</title>
     <link rel="stylesheet" href="style.css">
+    <script src="index.js"></script>
 </head>
 
 <body>
@@ -15,11 +16,22 @@
                 <li><a href="interactive.html">Interactive</a></li><br>
                 <li><a href="sources.html">Sources</a></li>
             </ul>
+            <button class="openbtn" onclick="openNav()">&#9776; Table of Contents</button>
         </nav>
+        <div id="tableOfContents" class="sidepanel">
+            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+            <ul>
+                <li><a href="#ethical-analysis">Our Ethical Analysis</a></li>
+                <li><a href="#option1">Ban ALPRs</a></li>
+                <li><a href="#option2">Allow Widespread Use of ALPRs</a></li>
+                <li><a href="#option3">Regulate ALPRs</a></li>
+                <li><a href="#resources">Resources for Action</a></li>
+            </ul>
+        </div>
 
         <main class="content">
-              <h1>Take Action!</h1>
-            <h2>Our Ethical Analysis</h2>
+            <h1>Take Action!</h1>
+            <h2 id="ethical-analysis">Our Ethical Analysis</h2>
             <img src="ethical_lens.png" alt="Rights lens: the idea that all humans have inherent human rights to dignity and freedom of choice. When considering ethical issues under a rights ethical lens we prioritize preserving these inherent human rights above all else. 
 
 Justice lens: focuses on the idea that each person should be given their due treatment. Part of analyzing ethical issues under a justice lens is prioritizing fairness no matter what, especially by making sure that wrongdoers are punished appropriately. 
@@ -27,30 +39,63 @@ Justice lens: focuses on the idea that each person should be given their due tre
 Utilitarian lens: considers what good comes from an action, what harm comes from it, and whether the probability of each negative and positive consequence occurring are favorable enough to commit to the particular action under ethical debate. 
 " width="100%">
             <ol>
-                <h3><li>Ban ALPRs</li></h3>
-                <p>To ban ALPRs could create a stronger community feeling because of less surveillance, but could also hinder police catching law breakers who are a threat to public safety. Banning them completely will also drastically change the way law enforcement work is currently being conducted which could have negative effects for on-going investigations and cases using these technologies. </p>
+                <h3>
+                    <li id="option1">Ban ALPRs</li>
+                </h3>
+                <p>To ban ALPRs could create a stronger community feeling because of less surveillance, but could also
+                    hinder police catching law breakers who are a threat to public safety. Banning them completely will
+                    also drastically change the way law enforcement work is currently being conducted which could have
+                    negative effects for on-going investigations and cases using these technologies. </p>
                 <ul>
-                    <li><b>Rights Lens:</b> Privacy will be respected above all else as there will not be an opportunity for law enforcement to track citizens without a warrant</li>
-                    <li><b>Justice Lens:</b> Crimes may go unsolved or take longer to solve without this technology, but citizens will not fear false identification by ALPRs causing unjustified prosecution.</li>
-                    <li><b>Utilitarian Lens:</b> Refusing to utilize this technology will hinder progress in law enforcement, but will also prevent harmful mass surveillance.</li>
+                    <li><b>Rights Lens:</b> Privacy will be respected above all else as there will not be an opportunity
+                        for law enforcement to track citizens without a warrant</li>
+                    <li><b>Justice Lens:</b> Crimes may go unsolved or take longer to solve without this technology, but
+                        citizens will not fear false identification by ALPRs causing unjustified prosecution.</li>
+                    <li><b>Utilitarian Lens:</b> Refusing to utilize this technology will hinder progress in law
+                        enforcement, but will also prevent harmful mass surveillance.</li>
                 </ul>
-                <h3><li>Allow Widespread Use of ALPRs</li></h3>
-                <p>A connected network of cameras could help police solve cases more efficiently. Missing persons cases require fast action to have the best chance of finding the person alive, so limiting this technology could cost lives. Widespread use could become problematic if ALPRs are exploited by people with access to them because people can be unfairly prosecuted if ALPRs are over used as the sole evidence in investigations or if they are used to track people without proper cause. This could lead to privacy and safety violations of individuals and continuing protest against the cameras by vandalizing ALPR cameras as we have already seen in the news recently, which could then make police work using them harder.</p>
+                <h3>
+                    <li id="option2">Allow Widespread Use of ALPRs</li>
+                </h3>
+                <p>A connected network of cameras could help police solve cases more efficiently. Missing persons cases
+                    require fast action to have the best chance of finding the person alive, so limiting this technology
+                    could cost lives. Widespread use could become problematic if ALPRs are exploited by people with
+                    access to them because people can be unfairly prosecuted if ALPRs are over used as the sole evidence
+                    in investigations or if they are used to track people without proper cause. This could lead to
+                    privacy and safety violations of individuals and continuing protest against the cameras by
+                    vandalizing ALPR cameras as we have already seen in the news recently, which could then make police
+                    work using them harder.</p>
                 <ul>
-                    <li><b>Rights Lens:</b> Citizens will feel that their privacy is being infringed upon, and there is the potential for law enforcement to abuse their access to the surveillance database.</li>
-                    <li><b>Justice Lens:</b> If license plates can be easily traced to missing persons and stolen vehicles, justice can be served quickly.</li>
-                    <li><b>Utilitarian Lens:</b>Unregulated surveillance will have the fastest results in crime cases, but will also cause harm to vulnerable groups who could be tracked without a warrant.</li>
+                    <li><b>Rights Lens:</b> Citizens will feel that their privacy is being infringed upon, and there is
+                        the potential for law enforcement to abuse their access to the surveillance database.</li>
+                    <li><b>Justice Lens:</b> If license plates can be easily traced to missing persons and stolen
+                        vehicles, justice can be served quickly.</li>
+                    <li><b>Utilitarian Lens:</b>Unregulated surveillance will have the fastest results in crime cases,
+                        but will also cause harm to vulnerable groups who could be tracked without a warrant.</li>
                 </ul>
-                <h3><li>Regulate ALPRs</li></h3>
-                <p>This could be a good compromise to the different outcomes from the previous options, but has its own issues as well. When regulations are implemented for technologies such as ALPRs the opinions on how much to regulate them and how can vary greatly, as we can see if you look at even the differences in polices between the states who have regulations surrounding ALPRs. They all share lots of broad principles, like that data should not be available to anyone who has it or that data should not be kept forever, but the specifics can vary greatly. To do their jobs law enforcement uses ALPR data to occasionally track specific individuals or vehicles so that they can carry out their jobs, but this also requires a certain measure of privacy violation and surveillance of people in areas using these technologies. </p>
+                <h3>
+                    <li id="option3">Regulate ALPRs</li>
+                </h3>
+                <p>This could be a good compromise to the different outcomes from the previous options, but has its own
+                    issues as well. When regulations are implemented for technologies such as ALPRs the opinions on how
+                    much to regulate them and how can vary greatly, as we can see if you look at even the differences in
+                    polices between the states who have regulations surrounding ALPRs. They all share lots of broad
+                    principles, like that data should not be available to anyone who has it or that data should not be
+                    kept forever, but the specifics can vary greatly. To do their jobs law enforcement uses ALPR data to
+                    occasionally track specific individuals or vehicles so that they can carry out their jobs, but this
+                    also requires a certain measure of privacy violation and surveillance of people in areas using these
+                    technologies. </p>
                 <ul>
-                    <li><b>Rights Lens:</b> Citizens will have the standard of privacy we expect when not under criminal investigation.</li>
-                    <li><b>Justice Lens:</b> Fair regulation will allow law enforcement to access necessary information while also protecting citizens against rogue stalking.  </li>
-                    <li><b>Utilitarian Lens:</b> Ideal regulation and legislation will cause the least harm and most benefit to citizen safety.</li>
+                    <li><b>Rights Lens:</b> Citizens will have the standard of privacy we expect when not under criminal
+                        investigation.</li>
+                    <li><b>Justice Lens:</b> Fair regulation will allow law enforcement to access necessary information
+                        while also protecting citizens against rogue stalking. </li>
+                    <li><b>Utilitarian Lens:</b> Ideal regulation and legislation will cause the least harm and most
+                        benefit to citizen safety.</li>
                 </ul>
             </ol>
 
-            <h2>Resources for Action</h2>
+            <h2 id="resources">Resources for Action</h2>
             <ul>
                 <li>
                     <p></p><a href="https://deflock.org/report">Report and view ALPR locations with deflock.org</a></p>
