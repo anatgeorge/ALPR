@@ -140,6 +140,10 @@
     text-decoration:underline;
 }
 
+a:focus {
+    color: rgb(230, 67, 39);
+}
+
 /*hover*/
 .navbar ul li a:hover{
     text-decoration:underline;
@@ -161,6 +165,10 @@
     input[type="radio"]:not(:disabled):hover { /*apply to active radio buttons*/
       outline: 3px solid tomato; /*add an outline*/
     }
+}
+
+.content a:hover {
+    color: rgb(230, 67, 39);
 }
 
 sup:hover {
@@ -209,8 +217,12 @@ p:target {
     background-color: rgb(255, 234, 118);
   }
 
+a {
+    color: black;
+}
+
 a:has(sup) {
-    text-decoration: none;
     color: rgb(230, 67, 39);
+    text-decoration: none;
 }
 
