@@ -1,6 +1,6 @@
 .container {
     display: grid;
-    grid-template-rows: 5rem 1fr; /*navbar height, then remaining space*/
+    grid-template-rows: 5rem 2em 1fr; /*navbar height, then remaining space*/
     grid-template-areas: /*This defines the visual positions*/
         "navbar"
         "sidepanel"
@@ -12,6 +12,7 @@
     grid-area: main;
     margin: 2rem;
     min-height: 100vh;
+    max-width: 80em;
 }
 
 .navbar {
@@ -19,17 +20,18 @@
     position: fixed;
     z-index: 1;
     width: 100%;
-    background-color:darkslategray;
 }
 
 .navbar ul {
     list-style-type: none; /*remove bullet points*/
-    justify-self: center;
+    margin: 0;
+    background-color: darkslategray;
     display: flex; /*puts list items next to each other*/
+    padding: 2rem;
+    justify-content: center;
 }
 
 .navbar ul li a {
-    display: block; /*vertically centered in navbar*/
     padding: 1rem; /*space between list items*/
     text-decoration: none; /*no underline*/
     font-weight: bold;
@@ -40,12 +42,12 @@
 .sidepanel {
   height: 31.25rem; 
   width: 0; /* 0 width - change this with JavaScript */
-  position: sticky; 
+  position: fixed; 
   z-index: 1; 
-  top: 0;
   left: 0;
-  background-color: darkslategray; 
+  background-color: rgb(16, 47, 47); 
   overflow-x: hidden; /* Disable horizontal scroll */
+  margin-top: 7rem; /*align with open button*/
   padding-top: 3.75rem;
   transition: 0.5s; /* 0.5 second transition effect to slide in the sidepanel */
 }
@@ -82,10 +84,11 @@
 .openbtn {
   font-size: 1.25rem;
   cursor: pointer;
-  background-color: darkslategray;
+  background-color: rgb(16, 47, 47);
   color: white;
   padding: .625rem .938rem;
   border: none;
+  display: block;
 }
 
 .iframe-wrapper{
@@ -162,6 +165,10 @@
     }
 }
 
+sup:hover {
+    text-decoration: underline;
+}
+
 /*text*/
 html,
 body {
@@ -181,6 +188,7 @@ h1 {
 
 h2 {
     font-size: 2.5rem;
+    font-weight: normal;
 }
 
 h3 {
@@ -196,11 +204,11 @@ p {
 }
 
 p:target {
-    background-color: gold;
-    display: inline-block;
+    background-color: rgb(255, 234, 118);
   }
 
 a:has(sup) {
     text-decoration: none;
+    color: rgb(230, 67, 39);
 }
 
