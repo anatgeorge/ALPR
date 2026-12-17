@@ -50,6 +50,7 @@
   margin-top: 7rem; /*align with open button*/
   padding-top: 3.75rem;
   transition: 0.5s; /* 0.5 second transition effect to slide in the sidepanel */
+  height: 100vh;
 }
 
 .sidepanel a {
