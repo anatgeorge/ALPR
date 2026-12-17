@@ -52,10 +52,6 @@
   transition: 0.5s; /* 0.5 second transition effect to slide in the sidepanel */
 }
 
-@media screen and (max-height: 5000px) {
-  .sidepanel {min-height:100vh;} /*needs mobile testing! it works on my computer for sure*/
-}
-
 .sidepanel a {
   padding: .5rem .5rem .5rem 2rem;
   text-decoration: none;
